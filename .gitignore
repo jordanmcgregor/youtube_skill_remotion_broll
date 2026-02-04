@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Rendered video output
+broll/out/
+
+# macOS
+.DS_Store
+
+# Per-project files (created fresh for each video, not part of template)
+brollplan.md
+
+# Local skill symlinks (machine-specific, not part of template)
+skills/
+
+# Remotion cache
+.remotion/

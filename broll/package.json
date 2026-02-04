@@ -1,0 +1,23 @@
+{
+  "name": "automation-hackers-broll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render BrollIntro",
+    "render": "npx remotion render BrollIntro out/broll-intro.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.417",
+    "@remotion/google-fonts": "^4.0.417",
+    "@remotion/transitions": "4.0.417",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.4.0",
+    "remotion": "4.0.417"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
